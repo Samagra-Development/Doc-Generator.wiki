@@ -21,4 +21,6 @@ Besides the core things, we also added the following functionalities to the syst
 - A URL shortener to compress the above links to share and track usage.
 
 ### TODO
-New Plugin based on [OpenXML](https://github.com/python-openxml/python-docx)
+- Remove Polr and update the URL Shortner.
+- New Plugin based on [OpenXML](https://github.com/python-openxml/python-docx).
+
