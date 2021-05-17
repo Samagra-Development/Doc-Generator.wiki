@@ -17,7 +17,7 @@ We have currently built the following Plugins
 2. [ODK Plugin](https://github.com/Samagra-Development/PDF-Package/tree/master/src/plugin/odk_plugin) - Builds on 1 to add additional functionalities related to ODK.
 
 Besides the core things, we also added the following functionalities to the system
-- A `file-uploader` to push the files to Google Cloud Storage/S3 and get public sharable links.
+- A `file-uploader` to push the files to Google Cloud Storage/S3/Minio and get public sharable links.
 - A URL shortener to compress the above links to share and track usage.
 
 ### TODO
