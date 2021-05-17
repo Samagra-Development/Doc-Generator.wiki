@@ -1,6 +1,7 @@
 ### Building a PDF
 
-Requires the following - Mapping Config (example - google sheet), Template (example - Google Doc).
+Requires the following - [Mapping Config](https://docs.google.com/spreadsheets/d/1Cl5krGK1exAYzXGdfb1mwCAAzjAFL6atGC4PNK64jgQ/edit#gid=1045179773) (example - google sheet), [Template](https://docs.google.com/document/d/1eaZ-PUbmzYyftxxNR_Tg83ThDlbLjEjtfZD0TEdx__k) (example - Google Doc). This will generate a PDF which looks like [this]()
+
 PDF Builder facilitates the following conversion,  
 
 `Raw Data + Config + Template = PDF`
