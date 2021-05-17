@@ -23,4 +23,5 @@ Besides the core things, we also added the following functionalities to the syst
 ### TODO
 - Remove Polr and update the URL Shortner.
 - New Plugin based on [OpenXML](https://github.com/python-openxml/python-docx).
+- Create a new API to to push data to Priority Queue to directly generate PDF based on OpenXML plugin.
 
