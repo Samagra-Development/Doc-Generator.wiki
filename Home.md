@@ -13,8 +13,8 @@ It has the following components
 4. `Plugins` that concrete implementations of the the `base`. 
 
 We have currently built the following Plugins
-1. Google Sheet + Google Docs Plugin
-2. ODK Plugin - Builds on 1 to add additional functionalities related to ODK.
+1. [Google Docs Plugin](https://github.com/Samagra-Development/PDF-Package/tree/master/src/plugin/google_doc_plugin) => Google Sheet + Google Docs Plugin
+2. [ODK Plugin](https://github.com/Samagra-Development/PDF-Package/tree/master/src/plugin/odk_plugin) - Builds on 1 to add additional functionalities related to ODK.
 3. #TODO - Plugin based on [OpenXML](https://github.com/python-openxml/python-docx)
 
 Besides the core things, we also added the following functionalities to the system
