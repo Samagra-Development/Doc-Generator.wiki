@@ -11,7 +11,7 @@ PDF Builder facilitates the following conversion,
 `Raw Data + Config + Template = PDF`
 
 It has the following components
-1. Server to ingest `Raw Data`
+1. Server to ingest `Raw Data` from an external service
 2. A Queue to process the above conversion sequentially (Currently a custom queue; We plan to move it to a Celery based things later)
 3. A `base` interface that allows you to build `Plugins`. You can find the interface definition [here](https://github.com/Samagra-Development/PDF-Package/blob/015ad5155a08db917a14a6915844ecbf863487e0/src/pdfbase/internal.py#L17).
 4. `Plugins` that concrete implementations of the the `base`. 
