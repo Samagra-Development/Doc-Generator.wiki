@@ -1,5 +1,5 @@
 
-# RFC Doc Generator v3
+# RFC Doc Generator APIs
 
 **Feature Name:** TypeScript Migration and API Specifications.  
 **Type:** Enhancement
