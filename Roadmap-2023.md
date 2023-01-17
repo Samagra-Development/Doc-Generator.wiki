@@ -13,11 +13,12 @@
 
 ## Summary
 
-Doc Generator is a microservice that allows for single and bulk creation, sharing, and archival of docs in a variety of supported formats available.
+* Redefining APIs to make them more generic and idempotent
+* Defining types and interfaces for fewer errors, memory optimization, and easy documentation
 
 ## Motivation
 
-To make doc generator an adoptable product that can be easily scaled to serve bulk tasks at enterprise level easily with the least amount of hassle. The goal is to have a single product for all the document create/share/archive tasks in an organization that is user-friendly and user-centric too.
+To make doc generator an adoptable product that can be easily scaled to serve bulk tasks at the enterprise level easily with the least amount of hassle. The goal is to have a single product for all the document create/share/archive tasks in an organization that is user-friendly and user-centric too.
 
 ## Detailed design
 
