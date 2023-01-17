@@ -8,16 +8,16 @@
 
 **Author:** Radhay
 
-**Related components:** Roadmap [link](https://github.com/Samagra-Development/Doc-Generator/issues/64)
+**Related components:** [Roadmap](https://github.com/Samagra-Development/Doc-Generator/issues/64)
 
 
 ## Summary
 
-Doc Generator is a microservice which would allow for bulk creation, sharing and archival of docs in variety of supported format available.
+Doc Generator is a microservice that allows for bulk creation, sharing, and archival of docs in a variety of supported formats available.
 
 ## Motivation
 
-After evaluating the use cases for doc generator like product in daily works inside a company for creating/sharing templatised reports in bulk on a regular basis, the goal is to make doc generator an adoptable product which can scale easily to serve bulk tasks as enterprise level easily with least hassle. The goal is to have a single product for all the document create/share/archive tasks in an organization which is user firendly and user centric too.
+After evaluating the use cases for doc generator like product in daily works inside a company for creating/sharing templatized reports in bulk on a regular basis, the goal is to make doc generator an adoptable product that can easily scale to serve bulk tasks at enterprise level easily with the least hassle. The goal is to have a single product for all the document create/share/archive tasks in an organization that is user friendly and user-centric too.
 
 ## Detailed design
 
