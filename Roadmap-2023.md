@@ -1,7 +1,7 @@
 
 # RFC Doc Generator v3
 
-**Feature Name:** TypeScript migration and make doc generator scalable and adoptable.
+**Feature Name:** TypeScript Migration and API Specifications.  
 **Type:** Enhancement
 
 **Start Date:** 2023-01-17
@@ -13,11 +13,11 @@
 
 ## Summary
 
-Doc Generator is a microservice that allows for bulk creation, sharing, and archival of docs in a variety of supported formats available.
+Doc Generator is a microservice that allows for single and bulk creation, sharing, and archival of docs in a variety of supported formats available.
 
 ## Motivation
 
-After evaluating the use cases for doc generator like product in daily works inside a company for creating/sharing templatized reports in bulk on a regular basis, the goal is to make doc generator an adoptable product that can easily scale to serve bulk tasks at enterprise level easily with the least hassle. The goal is to have a single product for all the document create/share/archive tasks in an organization that is user friendly and user-centric too.
+To make doc generator an adoptable product that can be easily scaled to serve bulk tasks at enterprise level easily with the least amount of hassle. The goal is to have a single product for all the document create/share/archive tasks in an organization that is user-friendly and user-centric too.
 
 ## Detailed design
 
